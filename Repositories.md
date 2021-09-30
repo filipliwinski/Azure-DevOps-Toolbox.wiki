@@ -2,7 +2,7 @@
 
 Gets repositories for the specified project.
 
-## Parameters
+### Parameters
 
 | Name | Description | Required | Default value |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Gets repositories for the specified project.
 
 Gets a repository with the specified name.
 
-## Parameters
+#### Parameters
 
 | Name | Description | Required | Default value |
 |---|---|---|---|
