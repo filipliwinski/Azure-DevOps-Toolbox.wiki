@@ -1,8 +1,12 @@
+    . ".\src\git\Repositories.ps1"
+
 # Get-Repositories
 
-Gets repositories for the specified project.
+Gets all repositories for the specified project.
 
-### Parameters
+Returns an array with repositories.
+
+## Parameters
 
 | Name | Description | Required | Default value |
 |---|---|---|---|
@@ -13,7 +17,9 @@ Gets repositories for the specified project.
 
 Gets a repository with the specified name.
 
-#### Parameters
+Returns an object with the repository details.
+
+## Parameters
 
 | Name | Description | Required | Default value |
 |---|---|---|---|
