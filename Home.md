@@ -27,9 +27,9 @@ Once the API clients have been generated and linked, you must provide the follow
 
 By default all the actions will be performed using the provided Azure DevOps Instance. In some cases it may be required to provide configuration for the target Azure DevOps instance. This is needed when you use the `-useTargetProject` flag when calling a function.
 
-> The `-useTargetProject` flag it is used in some functions, e.g. project migration.
+> The `-useTargetProject` flag it is used in some functions, e.g., project migration.
 
 - `$targetOrganization` - The name of the target organization in Azure DevOps.
 - `$targetProjectName` - The name of the target project in Azure DevOps.
-- `$targetPatToken` - valid PAT token with required permissions.
+- `$targetPatToken` - A valid PAT token with required permissions.
 - `$targetTfsServiceHost` - (only if using Azure DevOps Server) the URL of your target server instance in the following format: `{server:port}/tfs`
